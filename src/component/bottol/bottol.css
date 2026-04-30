@@ -1,0 +1,16 @@
+.bottol{
+    border: 2px solid rgb(228, 183, 183);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.btn{
+    padding: 7PX;
+    border: 1px solid wheat;
+    border-radius: 6px;
+    color: white;
+}
+.btn:hover{
+    background-color: rgb(160, 243, 215);
+    color: black;
+}
